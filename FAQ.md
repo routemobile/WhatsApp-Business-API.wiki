@@ -14,24 +14,29 @@ Some of the key differentiators are:
 
 
 **How does it work?**
-RML provides API and Dashboard to trigger messages. Brands can trigger messages to their end users either programmatically by integrating APi or use RML’s dashboard to trigger single/bulk messaging.
+
+RML provides API and Dashboard to trigger messages. Brands can trigger messages to their end users either programmatically by integrating API or use RML’s dashboard to trigger single/bulk messaging.
 
 
 **How can I import multiple API’s**
+
 Our APIs are hosted on postman and you can directly run the API on postman from  https://wbs.rmlconnect.net/ 
 
 
 **How secure is Route mobile API?**
+
 All WhatsApp messages are end to end to encrypted by AES 256 bit encryption. Additionally, RML APIs work on JWT Authentication based system.
 
 
 **Why am I getting an error code or unexpected response?**
+
 Since RML APIs work on JWT Authentication based system, you will require user credentials to access the Login API Authorization code.
  
 We request you to write back to whatsapp@routemobile.com and we will get back to you shortly with the sandbox user credentials.
 
 
 **What do I do if I am not a programmer?**
+
 We request you to email us at whatsapp@routemobile.com and we will get back to you shortly.
 
 
